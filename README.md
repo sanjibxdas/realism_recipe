@@ -1,4 +1,29 @@
-# Sanjib's Realism Recipe — Final
+# Realism Recipe
+
+**Everything needed to make AI UGC video look like a real person filmed it** — 57 realism rules, every useful technique extracted from 8 GitHub repos on Muse Video prompting, 45 curated example prompts, merged negative-prompt lists, every prompt template, and the full workflows for character consistency, segmenting, and verification. Built for Muse Video 2 portrait/UGC work: no face drift, no waxy skin, no studio polish — imperfections everywhere, phone-camera realism, audio that follows distance.
+
+## What's in this repo
+
+- **This README** — the final 57-rule Realism Recipe, with the copy-paste prompt block. Start here.
+- **[sources/](sources/)** — one exhaustive extraction per source repo: every useful technique, template, parameter, and workflow, translated where the original is in Chinese, with attribution and license notes.
+  - [apimodels/muse-video-prompts](sources/apimodels-muse-video-prompts.md) — 205 real prompts from X creators, reference-sheet format, phone-flaw spec
+  - [museaigen/awesome-muse-prompts](sources/museaigen-awesome-muse-prompts.md) — selfie vlog, POV, fashion close-up prompt gallery
+  - [imagineVid/Awesome-muse-video-prompts-and-skills](sources/imaginevid-awesome-muse-video-prompts-and-skills.md) — verified cases, shot template, iterate-one-variable method
+  - [aprilwu1988/muse-video-prompts-plus](sources/aprilwu1988-muse-video-prompts-plus.md) — 366 prompts with negative lists, e-commerce/talking-head sales
+  - [masonmosen/muse-video-prompt-skill](sources/masonmosen-muse-video-prompt-skill.md) — six-part template, segment stitching, frame verification
+  - [liangdabiao/realistic-portrait-video](sources/liangdabiao-realistic-portrait-video.md) — reference owns the face, blink mechanics, lag chain, failure taxonomy
+  - [dichenxiang/muse-video-prompt](sources/dichenxiang-muse-video-prompt.md) — Muse Video 2 director workflow, reference tags, seam engineering
+  - [realyoking/Better-Muse-Video-Generate-Skill](sources/realyoking-better-muse-video-generate-skill.md) — character sheets, whole-script-first, mandatory end check
+- **[prompts/](prompts/)** — merged across all repos:
+  - [templates.md](prompts/templates.md) — every prompt template in fill-in-the-blank form, with a chooser table
+  - [negative-prompts.md](prompts/negative-prompts.md) — merged avoid lists by failure type, ready-to-paste blocks
+  - [example-prompts.md](prompts/example-prompts.md) — 45 curated examples by format, with why each works
+- **[workflows/](workflows/)** — merged across all repos:
+  - [character-consistency.md](workflows/character-consistency.md) — keeping the same face across every segment
+  - [segmenting-and-stitching.md](workflows/segmenting-and-stitching.md) — building longer videos without seams or drift
+  - [verification-checklists.md](workflows/verification-checklists.md) — frame and audio checks before delivery
+
+---
 
 For UGC videos that should feel filmed in real life, not generated.
 Built from your FACELOVE prompt and your corrections (17 Dec 2026),
