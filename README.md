@@ -16,6 +16,7 @@
   - [realyoking/Better-Muse-Video-Generate-Skill](sources/realyoking-better-muse-video-generate-skill.md) — character sheets, whole-script-first, mandatory end check
   - [Ori Silver — hyper realistic AI UGC ads](sources/orisilver-hyper-realistic-ugc-ads.md) — remake a winning ad from one text prompt, 7-part order, timing from word count
   - [Meet Shukla — clone any UGC video](sources/meetshukla-clone-any-ugc-video.md) — timestamped transcript, one action per line, ~80 words per 30s, two quiet seconds
+  - [Arcads AI — 6 UGC ad formats](sources/arcads-muse2-ugc-formats.md) — 1000+ generations tested, block skeleton with LOCKS, hard jump cuts, six proven formats
 - **[prompts/](prompts/)** — merged across all repos:
   - [templates.md](prompts/templates.md) — every prompt template in fill-in-the-blank form, with a chooser table
   - [negative-prompts.md](prompts/negative-prompts.md) — merged avoid lists by failure type, ready-to-paste blocks
@@ -119,6 +120,23 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
       parts, words printed on it. Anything with cables, ports, stands,
       or print needs every part named — small product details are
       what the model changes first.
+    - **Use the block skeleton, same order every prompt:** FORMAT →
+      CHARACTER (identity-only reference, one fixed outfit) → PRODUCT
+      (exact reference, size, colours, label, how held/worn) →
+      SETTING → LIGHT (one source, which side of the face) → SHOTS
+      (time, framing, one action, one quoted line) → HUMAN DETAILS
+      (where eyes go off lens) → AUDIO → LOCKS (same person, outfit,
+      room, light; one product, same size; lines once, in order,
+      exactly as written, nothing added) → AVOID.
+    - **Count objects so counts hold:** "only ever ONE shoe", "exactly
+      two patches", "one bottle and ONE cap" — even when the
+      reference photo shows the product twice. State what the
+      reference shows that must not appear: studio background, second
+      copy, backdrop colour.
+    - **Describe which part moves vs stays still,** and write the
+      product's state at every step with its own time window — wet,
+      setting, peeling, done. "She applies it" forces the model to
+      guess.
 
 ## 3. Camera and room
 
@@ -156,6 +174,12 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
       comes from her, not the camera. Handheld is for scenes where
       she would actually hold the phone; a locked propped phone is
       what makes a sit-down talk feel real.
+    - **Or hard jump cuts at exact timestamps** — 5–10 shots per 30s,
+      framing, distance, and angle clearly changing each cut,
+      continuous within shots. Pick locked one-take or jump cuts and
+      state it; never drift between them. Deep focus, ordinary
+      exposure, slightly wide lens: background as sharp as the face,
+      because background blur is an AI tell in UGC.
 
 ## 4. Skin, texture, light
 
@@ -228,6 +252,13 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
       Muse drops lines around silent beats and the dialogue comes
       back with gaps. If she moves, she is talking; if she pauses,
       it is a breath inside a line, not a separate silent beat.
+    - **Eye contact only on landing lines.** Eyes go to the product,
+      room, mirror, her own screen image; return to lens when the
+      line lands. No sustained eye contact. One hand holds the
+      phone, so one free hand and one simple hand action per shot.
+      Start mid-sentence, finish mid-word; never a posed ending.
+      Off-camera voices — partner yards away, parent one floor up —
+      heard, never seen.
 35. **Secondary micro-life:** breathing at collarbone/neckline,
     flyaways drifting, earring sway, fabric sheen — only 2–4 items
     that actually exist in the reference, so still seconds aren't
@@ -314,6 +345,16 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
       room, and product — any winning ad becomes a template. Never
       clone the original creator's face. Length = the real video's
       length rounded up, so the whole thing fits one take.
+    - **Six proven UGC formats:** guilty confession (make the product
+      the problem; sincere shame never sounds like selling); bathroom
+      demo (product state at every step, one propped take); stress
+      test (hardest honest proof in the first 3 seconds, product
+      named after, stakes raised, one complaint at the end);
+      half-clean shot (before and after in one frame, understood
+      before speech); bad morning (one true small downside said
+      aloud makes the good line believable); friend films you (full
+      outfit, both hands free, reason to look away — for anything
+      worn or carried).
 46. **Length strategy:** ~10s per generation is the quality sweet
     spot. Over ~10s, build in short segments — but never generate
     independent segments with no shared constraint; that's what
