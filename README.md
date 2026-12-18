@@ -14,6 +14,8 @@
   - [liangdabiao/realistic-portrait-video](sources/liangdabiao-realistic-portrait-video.md) — reference owns the face, blink mechanics, lag chain, failure taxonomy
   - [dichenxiang/muse-video-prompt](sources/dichenxiang-muse-video-prompt.md) — Muse Video 2 director workflow, reference tags, seam engineering
   - [realyoking/Better-Muse-Video-Generate-Skill](sources/realyoking-better-muse-video-generate-skill.md) — character sheets, whole-script-first, mandatory end check
+  - [Ori Silver — hyper realistic AI UGC ads](sources/orisilver-hyper-realistic-ugc-ads.md) — remake a winning ad from one text prompt, 7-part order, timing from word count
+  - [Meet Shukla — clone any UGC video](sources/meetshukla-clone-any-ugc-video.md) — timestamped transcript, one action per line, ~80 words per 30s, two quiet seconds
 - **[prompts/](prompts/)** — merged across all repos:
   - [templates.md](prompts/templates.md) — every prompt template in fill-in-the-blank form, with a chooser table
   - [negative-prompts.md](prompts/negative-prompts.md) — merged avoid lists by failure type, ready-to-paste blocks
@@ -108,6 +110,15 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
     anchors, framing, what must not happen. But don't over-direct
     performance either: leave small natural gaps (a glance away, a
     pause). Fully choreographed reads staged.
+    - **Write directions for a real person filming themselves, not an
+      ad brief.** The closer the prompt sounds to an ordinary TikTok,
+      the closer the output. Include the phrase "not an ad"
+      deliberately. The model is literal: vague prompt, vague video.
+    - **Describe the product like to a friend who has never seen it:**
+      colour, size compared to a familiar object, material, pointable
+      parts, words printed on it. Anything with cables, ports, stands,
+      or print needs every part named — small product details are
+      what the model changes first.
 
 ## 3. Camera and room
 
@@ -267,6 +278,22 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
     per short line) or cut the line rather than cram. Short simple
     lines, one idea each; respelling guides for names and hard
     words; pauses marked in the line; one speaker per beat.
+    - **Word budget: ~80 English words per 30 seconds.** 83 words in
+      30s had room; the same 83 squeezed into 26s ran ~1.4s late;
+      130 words in 30s lost the final line entirely. Speech drifts
+      late cumulatively — budget for it. Other languages work but
+      need fewer words than English, and non-English scripts are
+      typed manually, never speech-to-text.
+    - **Timing derived from word count, not guessed:** when remaking
+      a real video, give each line the same share of total time as
+      its share of total words (line seconds = total seconds × line
+      words ÷ total words), preserving the speaker's pace — a fast
+      talker ~4.5 words/sec, a slower one ~3.7. Actions then land at
+      the same seconds as the original.
+    - **Final 2 seconds quiet:** end every talking video with two
+      wordless seconds of continuing action. This is a cushion, not a
+      mime beat — if the model runs late, the last line lands in
+      silence instead of being cut off.
 44. **Silence guards:** write "no speech" / "no music" explicitly
     when unwanted, or the model may add them. No captions, no
     subtitles, no on-screen text unless the brief asks.
@@ -280,6 +307,13 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
 45. **Whole script first:** timed shot list for the entire video
     before generating anything; beat durations sum to runtime;
     half a second of breathing room at part boundaries.
+    - **Cloning a real video:** transcribe every word with the second
+      each line begins; review at 2 frames per second and log hands
+      and face per line; one action per line taken from the original.
+      Keep the transcript shape and timing, swap in a new person,
+      room, and product — any winning ad becomes a template. Never
+      clone the original creator's face. Length = the real video's
+      length rounded up, so the whole thing fits one take.
 46. **Length strategy:** ~10s per generation is the quality sweet
     spot. Over ~10s, build in short segments — but never generate
     independent segments with no shared constraint; that's what
@@ -331,7 +365,11 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
     face swap.
 56. **Audio check:** transcribe the generated speech and confirm the
     script word for word; check loudness follows camera distance;
-    a track existing is not a track being continuous.
+    a track existing is not a track being continuous. Sound level
+    varies wildly between generations — one take can come back ~15 dB
+    quieter than another — so level the audio before posting. Expect
+    small word swaps and unrequested additions; the voice is the
+    weakest link and gives AI away before the picture does.
 57. **Failure = regenerate that segment,** one variable changed.
     Never deliver with an apology. Report what couldn't be verified.
 
