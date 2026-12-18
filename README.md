@@ -136,6 +136,15 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
 20. **One-take protection:** a long continuous shot needs explicit
     "one continuous shot, no cuts" or the model inserts jump cuts.
     Conversely, name hard cuts as hard cuts and place them on beats.
+    - **Start from a neutral resting frame:** she begins settled and
+      still in frame — natural resting expression, hands down — and
+      the action grows out of that frame. No mid-gesture, mid-word
+      cold open unless the scene is meant to feel caught mid-moment.
+    - **Lock the camera for talking-head shots:** phone propped and
+      fixed, no zooms, no push-ins, no reframing mid-line. Movement
+      comes from her, not the camera. Handheld is for scenes where
+      she would actually hold the phone; a locked propped phone is
+      what makes a sit-down talk feel real.
 
 ## 4. Skin, texture, light
 
@@ -200,6 +209,14 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
 34. **Hands and body:** touching hair and face, adjusting clothing,
     fidgeting, leaning in and out, head tilts, shoulder shrugs,
     gestures drifting out of frame. Hands never cover the face.
+    - **Tie every gesture to a spoken line:** each hand movement,
+      nod, or lean lands on a specific word or phrase she is saying.
+      Gestures with no line attached read as mime.
+    - **No silent mime beats:** never direct a beat where she acts
+      without speaking — nodding, pointing, reacting in silence.
+      Muse drops lines around silent beats and the dialogue comes
+      back with gaps. If she moves, she is talking; if she pauses,
+      it is a breath inside a line, not a separate silent beat.
 35. **Secondary micro-life:** breathing at collarbone/neckline,
     flyaways drifting, earring sway, fabric sheen — only 2–4 items
     that actually exist in the reference, so still seconds aren't
@@ -233,10 +250,19 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
     the moment of speaking, bound to speaker + tone + lip-sync.
     Writing it twice = spoken twice. Writing only effects = silent
     video. Dialogue only in shot sizes where the mouth is visible.
+    - **Paste the exact script in quotes:** the full script goes into
+      the prompt word for word inside quotation marks, never
+      paraphrased, summarized, or described as "she talks about…".
+      What is in quotes is what gets spoken.
 42. **Language + accent declared every time** — native British,
     casual — in the header and per segment. Voice profile (age,
     pitch, timbre, accent, speed, energy, speech habits) repeated
     verbatim; emotion may change, identity may not.
+    - **Specify accent, pace, and close phone mic together:** every
+      prompt states the accent, the speaking pace (fast and slightly
+      rushed, or slow sit-down), and that the voice is recorded
+      close on the phone microphone — present, intimate, room noise
+      underneath, never distant or studio-clean.
 43. **Speech-rate budgeting:** the line must fit its window (~2–3s
     per short line) or cut the line rather than cram. Short simple
     lines, one idea each; respelling guides for names and hard
@@ -244,6 +270,10 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
 44. **Silence guards:** write "no speech" / "no music" explicitly
     when unwanted, or the model may add them. No captions, no
     subtitles, no on-screen text unless the brief asks.
+    - **Ban captions and music outright:** every prompt ends with no
+      captions, no subtitles, no on-screen text, no music, no
+      background score. Stated every time, never assumed — the model
+      adds them back the moment they go unmentioned.
 
 ## 7. Workflow — building longer videos
 
