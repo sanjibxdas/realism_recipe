@@ -18,6 +18,7 @@
   - [Meet Shukla — clone any UGC video](sources/meetshukla-clone-any-ugc-video.md) — timestamped transcript, one action per line, ~80 words per 30s, two quiet seconds
   - [Arcads AI — 6 UGC ad formats](sources/arcads-muse2-ugc-formats.md) — 1000+ generations tested, block skeleton with LOCKS, hard jump cuts, six proven formats
   - [Manu Zürcher — ultra-realistic AI UGC for free](sources/manu-zurcher-ultra-realistic-ugc-free.md) — 8-angle identity sheet, source video as motion reference, silent reaction format, sound added in post
+  - [YannHmd — framing, emotion, reference, timings](sources/yannhmd-realism-framing-emotion-reference-timings.md) — human friction over spectacle, emotion in two beats, place completes the thought, interview framing
 - **[prompts/](prompts/)** — merged across all repos:
   - [templates.md](prompts/templates.md) — every prompt template in fill-in-the-blank form, with a chooser table
   - [negative-prompts.md](prompts/negative-prompts.md) — merged avoid lists by failure type, ready-to-paste blocks
@@ -260,6 +261,18 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
       Start mid-sentence, finish mid-word; never a posed ending.
       Off-camera voices — partner yards away, parent one floor up —
       heard, never seen.
+    - **Emotion arc, precise and physical:** one exact physical
+      emotion per timed segment — breathless, trembling smile, voice
+      breaking — never a vague "happy". Reveal emotion in two beats
+      and let the viewer feel the tipping point where it turns; that
+      moment, not the tears, reads true. Give every feeling a
+      concrete reason to react and let the place complete the
+      thought: a look at the blocks behind the stadium, a glance at
+      someone blurred in the background. Timings stop emotion
+      smearing across the whole clip; choreographed silences and
+      looks live in the gaps. Realism is human friction — hesitation,
+      embarrassment, ambient noise, a conversation that began before
+      recording — not spectacle.
 35. **Secondary micro-life:** breathing at collarbone/neckline,
     flyaways drifting, earring sway, fabric sheen — only 2–4 items
     that actually exist in the reference, so still seconds aren't
