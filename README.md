@@ -17,6 +17,7 @@
   - [Ori Silver — hyper realistic AI UGC ads](sources/orisilver-hyper-realistic-ugc-ads.md) — remake a winning ad from one text prompt, 7-part order, timing from word count
   - [Meet Shukla — clone any UGC video](sources/meetshukla-clone-any-ugc-video.md) — timestamped transcript, one action per line, ~80 words per 30s, two quiet seconds
   - [Arcads AI — 6 UGC ad formats](sources/arcads-muse2-ugc-formats.md) — 1000+ generations tested, block skeleton with LOCKS, hard jump cuts, six proven formats
+  - [Manu Zürcher — ultra-realistic AI UGC for free](sources/manu-zurcher-ultra-realistic-ugc-free.md) — 8-angle identity sheet, source video as motion reference, silent reaction format, sound added in post
 - **[prompts/](prompts/)** — merged across all repos:
   - [templates.md](prompts/templates.md) — every prompt template in fill-in-the-blank form, with a chooser table
   - [negative-prompts.md](prompts/negative-prompts.md) — merged avoid lists by failure type, ready-to-paste blocks
@@ -355,6 +356,21 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
       aloud makes the good line believable); friend films you (full
       outfit, both hands free, reason to look away — for anything
       worn or carried).
+    - **Silent reaction recreation (motion reference):** for a
+      no-dialogue reaction video, upload the character sheet as
+      identity reference and the source video as motion reference,
+      roles assigned explicitly; recreate its exact expressions,
+      gestures, head and body movement, camera movement, and timing
+      with your character, same duration, one continuous shot,
+      vertical 9:16. State the negatives absolutely: zero text, zero
+      captions, zero speaking, zero audio — and remove the source's
+      text overlays. Add hook, demo, and trending sound in the edit,
+      never in the generation. Pick the reaction (surprise,
+      laughter, crying) to fit the product first, then find a source
+      you may reuse. The no-silent-mime rule protects spoken lines;
+      it does not apply when the whole video is intentionally
+      silent. An 8-angle iPhone-style identity sheet makes the
+      reusable creator stronger.
 46. **Length strategy:** ~10s per generation is the quality sweet
     spot. Over ~10s, build in short segments — but never generate
     independent segments with no shared constraint; that's what
