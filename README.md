@@ -19,6 +19,7 @@
   - [Arcads AI — 6 UGC ad formats](sources/arcads-muse2-ugc-formats.md) — 1000+ generations tested, block skeleton with LOCKS, hard jump cuts, six proven formats
   - [Manu Zürcher — ultra-realistic AI UGC for free](sources/manu-zurcher-ultra-realistic-ugc-free.md) — 8-angle identity sheet, source video as motion reference, silent reaction format, sound added in post
   - [YannHmd — framing, emotion, reference, timings](sources/yannhmd-realism-framing-emotion-reference-timings.md) — human friction over spectacle, emotion in two beats, place completes the thought, interview framing
+  - [Billel — AI realism full guide](sources/billelxyz-ai-realism-full-guide.md) — nobody performs, capture a reaction not a demo, operator flaws, worn details, 10-block structure, one close-up per small detail
 - **[prompts/](prompts/)** — merged across all repos:
   - [templates.md](prompts/templates.md) — every prompt template in fill-in-the-blank form, with a chooser table
   - [negative-prompts.md](prompts/negative-prompts.md) — merged avoid lists by failure type, ready-to-paste blocks
@@ -273,6 +274,19 @@ averages. The average *is* the AI look. Physical facts beat adjectives.
       looks live in the gaps. Realism is human friction — hesitation,
       embarrassment, ambient noise, a conversation that began before
       recording — not spectacle.
+    - **Nobody performs for the camera.** Capture a reaction, not a
+      demo: someone who was there films an unguarded moment for
+      their own camera roll, and the subject sells nothing. The
+      camera has an operator with named flaws — framing a beat late,
+      one misjudged zoom, autofocus hunting once — not generic
+      shake. Details specific and worn (pilling sweater, chipped
+      polish, yesterday's mascara): new and clean looks fake, worn
+      looks real. Leave the background alive, list 3–4 room sounds,
+      two voices with hesitations and a line starting on the tail
+      of a laugh, unfinished lines, end on a spontaneous gesture,
+      stop mid-life. When adapting a proven prompt, change place,
+      character, product, and lines — never the camera and sound
+      sentences; they are what make it real.
 35. **Secondary micro-life:** breathing at collarbone/neckline,
     flyaways drifting, earring sway, fabric sheen — only 2–4 items
     that actually exist in the reference, so still seconds aren't
